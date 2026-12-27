@@ -1,15 +1,15 @@
-# wyesim — [Try the Live Demo →](https://rahulsanjiv-r.github.io/wyesim/)
+# wyesim — [Try the Live Demo →](https://rahulsanjivr.github.io/wyesim/)
 
 **A deterministic 3-phase PDU cascading trip failover and CSP auto-balance simulator for high-density AI data center commissioning (15–50 kW).**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-rahulsanjiv--r.github.io%2Fwyesim-111111.svg)](https://rahulsanjiv-r.github.io/wyesim/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-rahulsanjivr.github.io%2Fwyesim-111111.svg)](https://rahulsanjivr.github.io/wyesim/)
 [![License: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-111111.svg)](./LICENSE)
 [![Data License: CDLA-Permissive-2.0](https://img.shields.io/badge/Catalog-CDLA--Permissive--2.0-333333.svg)](./LICENSE-DATA)
 [![NEC 210.20(A)](https://img.shields.io/badge/NEC-210.20(A)_80%25-111111.svg)](#electrical-standards-enforced)
 [![NEMA MG-1](https://img.shields.io/badge/NEMA-MG--1_1%25_V--Unbal-333333.svg)](#electrical-standards-enforced)
 [![Pure Monochrome HMI](https://img.shields.io/badge/UI-Pure_Monochrome-111111.svg)](./DESIGN.md)
 
-**[Try the live demo](https://rahulsanjiv-r.github.io/wyesim/)** - runs entirely in your browser, nothing to install.
+**[Try the live demo](https://rahulsanjivr.github.io/wyesim/)** - runs entirely in your browser, nothing to install.
 
 ![wyesim demo: clicking Feed A Loss trips a 3-phase PDU branch breaker red, then sub-50ms CSP Auto-Balance reroutes patch cords to 0 trips](docs/images/wyesim-demo.gif)
 
@@ -38,7 +38,7 @@ Planning a high-density AI rack and not sure it survives losing a feed? `wyesim`
 
 ### Run the Interactive 42U Workbench
 ```bash
-git clone https://github.com/rahulsanjiv-r/wyesim.git
+git clone https://github.com/rahulsanjivr/wyesim.git
 cd wyesim
 npm install
 npm run dev
